@@ -1,0 +1,1780 @@
+Log: [b21126b9-8650-47c8-9ece-6e2dc2d368b8:2026-02-24T18:27:42.143841+0200 - INFO - Succesfully accessed /]
+Log: [791be7f8-10e3-4139-ab68-5e1a3ac30ee0:2026-02-24T18:27:42.551720+0200 - WARNING - Request to /favicon.ico failed with status code 404]
+Log: [7f7de8fb-229e-4eb2-be27-0865a004f3cd:2026-02-24T18:27:45.306557+0200 - INFO - Succesfully accessed /docs]
+Log: [dff97179-0b2d-4ba2-8cec-60ffb82933ff:2026-02-24T18:27:46.978063+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [ca72c899-769d-4f93-9806-1f6315ff56ac:2026-02-24T18:27:49.503887+0200 - INFO - Succesfully accessed /docs]
+Log: [ae807c6a-ede2-4327-be22-4f199cb2d53c:2026-02-24T18:27:49.830225+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [e7e208d1-5d2c-47ac-84e3-77389d732923:2026-02-24T18:28:03.682580+0200 - ERROR - Request to /auth/register/ failed with exception [Errno 111] Connect call failed ('127.0.0.1', 5432)]
+Log: [d615687c-9c38-48ed-8b63-327463549881:2026-02-24T18:28:50.186320+0200 - ERROR - Request to /auth/register/ failed with exception 'password' is an invalid keyword argument for User]
+Log: [54c7a93e-4084-4eb9-8d1e-fca4fced5731:2026-02-24T18:29:03.409606+0200 - ERROR - Request to /auth/register/ failed with exception 'password' is an invalid keyword argument for User]
+Log: [43306439-3d07-4fed-9458-c1bf8e9c8b05:2026-02-24T18:30:49.573696+0200 - INFO - Succesfully accessed /docs]
+Log: [6f57175b-8df3-4f02-b0bd-e2f50f4d5263:2026-02-24T18:30:49.834232+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [d2a7287e-49f7-4cb1-b800-5ecb2368e931:2026-02-24T18:31:02.647992+0200 - INFO - Succesfully accessed /auth/register/]
+Log: [204b3b97-75dc-46dd-86c0-f304abfe65c6:2026-02-24T18:52:51.859459+0200 - WARNING - Request to / failed with status code 401]
+Log: [0c8dcfe5-c0e2-43d2-8cb6-da4c4faec74f:2026-02-24T18:52:54.007239+0200 - INFO - Succesfully accessed /docs]
+Log: [ede5eb4c-c147-41be-9746-5b0a9a626f66:2026-02-24T18:52:54.233094+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [3fb6065a-f3ae-4931-9e5a-b7894eab510f:2026-02-24T18:53:04.019793+0200 - WARNING - Request to /auth/token failed with status code 404]
+Log: [9e5e19a5-cb44-4508-9a02-b743b019c79e:2026-02-24T18:54:44.564357+0200 - INFO - Succesfully accessed /docs]
+Log: [9432bae9-0b5e-4661-a329-8768e669e264:2026-02-24T18:54:44.813505+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [6186a68f-81ef-4ccc-a8f8-160ee5b0d8a9:2026-02-24T18:54:48.617739+0200 - WARNING - Request to /auth/token failed with status code 404]
+Log: [e697f68a-12c2-45c7-afb8-339b4575af2f:2026-02-24T18:55:36.193708+0200 - INFO - Succesfully accessed /docs]
+Log: [4096a69e-43d3-49a3-a0c8-2425ade228cd:2026-02-24T18:55:36.387330+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [52ff4854-9401-447b-8ad5-5256ee26d5db:2026-02-24T18:55:40.074002+0200 - WARNING - Request to /auth/token failed with status code 404]
+Log: [94cf8114-3667-402e-afa2-653da54cebec:2026-02-24T18:58:01.776482+0200 - INFO - Succesfully accessed /docs]
+Log: [a792749d-e045-4f87-bb1e-eb7263528eb6:2026-02-24T18:58:01.934952+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [602d7bd5-30b4-478b-a4b0-a3a0d36e8b6d:2026-02-24T18:58:06.051577+0200 - INFO - Succesfully accessed /auth/login]
+Log: [728bca56-e8e0-47d7-9a3f-8a9c68aefff3:2026-02-24T18:58:06.107942+0200 - ERROR - Request to /auth/login/ failed with exception hash could not be identified]
+Log: [641834ae-225a-4d75-b191-e0ab117e1194:2026-02-24T19:00:18.948698+0200 - INFO - Succesfully accessed /docs]
+Log: [31f16e07-7c1c-4adb-a7b8-0d46c7f276de:2026-02-24T19:00:19.220060+0200 - INFO - Succesfully accessed /openapi.json]
+Log: [de28059e-2970-4fa8-b19a-9645919956b5:2026-02-24T19:00:22.670785+0200 - INFO - Succesfully accessed /auth/login]
+Log: [24d53492-435d-4268-86d9-59331dff777d:2026-02-24T19:00:22.723862+0200 - ERROR - Request to /auth/login/ failed with exception hash could not be identified]
+Log: [671315c5-344e-48fb-86cd-14c8f884abcc:2026-02-24T19:01:22.633283+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [c96df59e-315c-4cca-a1cc-e0eed6b78732:2026-02-24T19:01:22.819676+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [da2c9f72-ecd3-45a1-a377-a453dd0cd80f:2026-02-24T19:01:29.146283+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [36e84642-ea0c-4c36-b100-41c1c77442b1:2026-02-24T19:01:29.226445+0200 - ERROR - log_middleware - Request to /auth/login/ failed with exception hash could not be identified]
+Log: [38fbffb9-4a5b-43c8-abb2-ddc384824151:2026-02-24T19:07:03.244046+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [de96aa69-747b-47c1-89e4-ca1334355211:2026-02-24T19:07:03.548863+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [51f90711-ee82-4261-a778-452bf44bb536:2026-02-24T19:07:14.072144+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [5a93fd23-b82b-419a-b0d5-0c168291edaa:2026-02-24T19:07:14.135462+0200 - ERROR - log_middleware - Request to /auth/login/ failed with exception hash could not be identified]
+Log: [8d7d6d91-22ed-4754-abce-c0436ab85981:2026-02-24T19:07:26.297075+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [8cd18122-d6b8-49b3-9c34-caf6e904ca49:2026-02-24T19:07:40.524038+0200 - ERROR - log_middleware - Request to /auth/login/ failed with exception hash could not be identified]
+Log: [d42382e5-8fab-400d-9fa0-89c799dbfcfb:2026-02-24T19:07:54.318424+0200 - WARNING - log_middleware - Request to /auth/login/ failed with status code 401]
+Log: [21fd840d-92b0-43af-9c08-55c0ff0afed1:2026-02-24T19:12:03.554113+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [dee10bd9-2322-43a3-b45b-4d2cbf0cb3e8:2026-02-24T19:12:03.820768+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [466ed921-c48c-4cd5-a202-337466103860:2026-02-24T19:12:09.382964+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [af9f4906-0b17-4886-b88f-91dd407a42c0:2026-02-24T19:12:09.718427+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [e0c94e21-e009-46c6-8dbb-915342ac20dd:2026-02-24T19:12:16.411973+0200 - INFO - log_middleware - Succesfully accessed /]
+Log: [d9fa50f9-7a80-4ad9-a567-011bc5e11ebe:2026-02-24T19:12:22.647836+0200 - WARNING - log_middleware - Request to / failed with status code 401]
+Log: [590321b2-a6ae-4b78-8262-ea14843f8629:2026-02-24T19:12:40.306101+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [551e8d03-9a3a-4b88-bd2a-20e47ff777c1:2026-02-24T19:12:40.550733+0200 - WARNING - log_middleware - Request to /auth/login/ failed with status code 401]
+Log: [10112016-d075-4359-bdc5-e5a18112b226:2026-02-24T19:12:57.984171+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [55ad9e97-1f1b-4337-98d1-6ffb12636bf7:2026-02-24T19:12:58.218384+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [76f9bc68-a6b5-4f67-9a80-f67ec18e47ab:2026-02-24T19:13:03.710930+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [243a7672-df9a-4d04-97af-1e707140bc30:2026-02-24T19:13:03.970619+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [ee99162c-a742-4aa7-95a5-8207b101b99b:2026-02-25T18:48:54.626336+0200 - WARNING - log_middleware - Request to / failed with status code 401]
+Log: [6c493543-f7f6-4cb7-92a1-77d41597421c:2026-02-25T18:48:55.038947+0200 - WARNING - log_middleware - Request to /favicon.ico failed with status code 404]
+Log: [f6252d69-aedf-4a96-9fe7-23ffba2fd70f:2026-02-25T18:49:33.165915+0200 - WARNING - log_middleware - Request to / failed with status code 401]
+Log: [bda31fc4-bea7-4dbc-b249-002d9a0bd317:2026-02-25T18:49:49.370606+0200 - INFO - log_middleware - Succesfully accessed /]
+Log: [a4531150-890a-4c6d-950c-34ebdb567136:2026-02-25T18:49:51.571274+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [dcfb2d04-408d-40fc-8094-8ab6128bd10b:2026-02-25T18:49:51.826126+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [9700cfb1-c1d8-4c09-a112-b545b3a28e4e:2026-02-25T18:49:52.627334+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [f941b0a5-7c28-4d54-a0f5-896327586f2f:2026-02-25T18:49:52.774141+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [2748dd57-8329-4e59-89b5-1d82bb804ae9:2026-02-25T18:49:55.662796+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [3a4c9534-5310-49cd-857d-6ef5bdb0c5f7:2026-02-25T18:49:55.776485+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [306e832b-fdf2-4b30-8926-3d3699b821a6:2026-02-25T18:54:51.219138+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [516dca5f-96b7-43b2-aa98-7e6572a15af3:2026-02-25T18:54:51.467010+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [9b6389c2-83e1-4834-b0ce-1d06c51b6587:2026-02-25T18:55:00.590269+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [b3083a97-586e-4030-a31d-20520dc4ef71:2026-02-25T18:55:00.950499+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [a1d5ad56-378c-4224-8991-8c46d894d71e:2026-02-25T18:55:10.469247+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange]
+Log: [71fc4700-6eff-42f5-8566-c80314b8ccd7:2026-02-25T19:06:39.753880+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [60148e1f-881c-4a30-87a3-57307999acad:2026-02-25T19:06:40.013311+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [85824d65-f77e-4da1-8ef5-aaa011634946:2026-02-25T19:06:44.463543+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [88215168-1c9f-4e7a-afa0-9c11ca691e40:2026-02-25T19:06:44.806842+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [7e360778-e752-4cb4-96a2-35e7bec600e5:2026-02-25T19:06:53.477618+0200 - ERROR - log_middleware - Request to /currency/AUD failed with exception 'str' object has no attribute 'code']
+Log: [41837ee2-eb9e-4de0-8c7c-ff4edca993fc:2026-02-25T19:08:05.382631+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [c262908d-0fe8-44e6-b4eb-d87d42c6bce8:2026-02-25T19:08:05.634115+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [578cd4cd-90a3-45b2-b55e-bfe1f07df315:2026-02-25T19:08:11.432539+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [a4cae1c8-b4d4-464d-9670-932fa4ee79a7:2026-02-25T19:08:11.768893+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [880f7c57-a355-42cf-8f84-070004441de1:2026-02-25T19:08:19.548763+0200 - ERROR - log_middleware - Request to /currency/AUD failed with exception 'AUD']
+Log: [9f5853f2-e846-46b2-90e2-a25d8f084037:2026-02-25T19:09:42.368355+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [ec44a3da-92a6-48ce-9e4c-cdb08b5a7949:2026-02-25T19:09:42.605720+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [8d0262d1-94ac-4e6d-9f43-0944dd9066a5:2026-02-25T19:09:50.573682+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [5d5655a1-1560-4848-9d87-2a133af295b1:2026-02-25T19:09:50.911714+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [4e815157-5f87-4ad3-be7a-cad9f6c094a4:2026-02-25T19:10:03.980094+0200 - ERROR - log_middleware - Request to /currency/AUD failed with exception 'AUD']
+Log: [1cc3bfc2-f8ab-4448-8319-1f204f04282a:2026-02-25T19:11:27.233573+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [fab91cf5-d779-4cad-8954-217424bf2e55:2026-02-25T19:11:27.505320+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [a3ceedd9-42ab-49f0-afd6-c19d424eb9a3:2026-02-25T19:11:35.249199+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [b0b016bf-4191-4370-8899-70ddbc696056:2026-02-25T19:11:35.579273+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [e365b6fe-ad60-4396-8ad4-e95e29be2588:2026-02-25T19:11:41.431344+0200 - ERROR - log_middleware - Request to /currency/AUD failed with exception 'AUD']
+Log: [b094941c-dd28-46b7-ab6c-a1f238ac6ed4:2026-02-25T19:12:44.416395+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [fb6ecc08-48dc-450a-8c34-d7f73d31b928:2026-02-25T19:12:44.608311+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [cdb71c6f-73a0-4e65-a5c7-8d1b11d01085:2026-02-25T19:12:51.881749+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [fb0b09b1-5e8b-4ec4-ad88-570a2157608d:2026-02-25T19:12:52.212957+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [158e8630-6efe-4322-85ae-13f411329c0a:2026-02-25T19:12:59.939084+0200 - INFO - log_middleware - Succesfully accessed /currency/AUD]
+Log: [3766d5d7-a2a1-4952-903e-7ad5ff9a8048:2026-02-25T19:13:42.875080+0200 - INFO - log_middleware - Succesfully accessed /currency/BRL]
+Log: [3aa41ad1-226b-4efa-9809-409a55e7fa7b:2026-02-25T19:14:08.180272+0200 - WARNING - log_middleware - Request to /currency/BRLWRG failed with status code 404]
+Log: [33a73747-939d-4553-95cd-e1e1ee8a8ac9:2026-02-25T19:15:14.461760+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [ed1479a5-be49-49d5-b2e5-eaedb02f8371:2026-02-25T19:15:14.774252+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [b75da65f-92f6-49f2-84f0-14d796bf3f89:2026-02-25T19:15:21.183194+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [ecdc6b18-9d13-4073-9d21-9c17798d8b49:2026-02-25T19:15:21.514740+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [6f5a0f39-960a-4104-b940-e1f2b534f535:2026-02-25T19:15:27.115468+0200 - WARNING - log_middleware - Request to /currency/aweg  failed with status code 404]
+Log: [75aa6089-aafd-4907-bc17-791771a8708c:2026-02-25T19:16:45.742013+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [80457803-f21d-4d36-8c83-2e0fafbdf4bb:2026-02-25T19:16:45.959116+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [6a57d112-483d-48e5-955f-93f11a8f8e82:2026-02-25T19:16:51.006401+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [3fdeb4e5-023b-4d19-bda1-c12d8a5e01d4:2026-02-25T19:16:51.342308+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [717e97dd-6b8b-4763-a1b1-94603e13321b:2026-02-25T19:17:05.039219+0200 - WARNING - log_middleware - Request to /currency/ADF failed with status code 404]
+Log: [5083c73a-738f-4f4b-802a-3cc1283f3154:2026-02-25T19:17:11.666460+0200 - WARNING - log_middleware - Request to /currency/DOL failed with status code 404]
+Log: [6be63e8b-09c7-4a49-948e-501501c03b6d:2026-02-25T19:17:16.024660+0200 - WARNING - log_middleware - Request to /currency/DLR failed with status code 404]
+Log: [6f08dd1e-74be-43a9-b64d-a672893d7f20:2026-02-25T19:17:20.608902+0200 - INFO - log_middleware - Succesfully accessed /currency/USD]
+Log: [6339d58d-0ebf-41a7-a55e-ebc6e43e6334:2026-02-25T19:21:07.967564+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [18f9f03f-b3a4-412c-9887-b0d581cb9080:2026-02-25T19:21:08.211806+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange]
+Log: [358b2c89-6ce2-4ca7-9896-9dc3689a8164:2026-02-25T19:21:08.241057+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [ccd15b85-7663-4bac-be26-5e152834f0e8:2026-02-25T19:21:13.615199+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [2d14b352-1b11-40a2-888b-f2f73ba3487e:2026-02-25T19:21:13.931544+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [d2713c8b-33ff-413c-92b7-4b58c3958dcd:2026-02-25T19:21:18.574163+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange]
+Log: [f7bc291f-ddb6-4cc8-b035-59f1a8ec8c45:2026-02-25T19:23:38.338300+0200 - INFO - log_middleware - Succesfully accessed /currency/USD]
+Log: [4a6b6bce-9a83-4486-a99a-22d3960e4bc6:2026-02-25T19:27:01.031094+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [f25fa350-abfd-4f53-bec5-babd672b14ec:2026-02-25T19:27:01.327687+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [8a0b54f4-f6df-4f5c-b8e6-c1e012f868fc:2026-02-25T19:27:14.764680+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [7ce13936-d35d-44c7-be58-fed67c9f3b9f:2026-02-25T19:27:15.095273+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [41fb0fd3-ee40-48a7-9921-ef5562741f04:2026-02-25T19:27:25.890744+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange]
+Log: [08f85fbc-fb1e-4cc7-991d-37b60215f796:2026-02-25T19:29:20.386997+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [bf7f80f0-e506-4933-8f38-580a7964e614:2026-02-25T19:29:20.645895+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [916c7ab4-1fbd-46ad-99a0-3f033626b405:2026-02-25T19:29:25.510492+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [c94fdf45-ddaf-4936-9dab-6f42c056f036:2026-02-25T19:29:25.821261+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [47a9c5d1-f310-47d6-b964-0ef83c9baf68:2026-02-25T19:29:35.093360+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [91d3a446-1d4c-4153-b62e-67bdef723f33:2026-02-25T19:29:35.253346+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [4b0580d1-9e85-4549-a52b-54691b7824f7:2026-02-25T19:29:40.318963+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [59788f86-649f-4839-acbf-89d00dd21e4e:2026-02-25T19:29:40.656906+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [9ad758b2-b96b-4241-b6d0-7c52e5d9bd13:2026-02-25T19:29:47.649011+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange]
+Log: [f2d56cd3-bfde-4ff2-adb2-6f41543a94c5:2026-02-25T19:29:57.669256+0200 - ERROR - log_middleware - Request to /currency/exchange/USD failed with exception unsupported operand type(s) for /: 'float' and 'str']
+Log: [a698c99f-d253-43b5-a8af-34fc26c722ec:2026-02-25T19:30:45.864387+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [545c4017-7f52-4402-b169-0e26f816c4a0:2026-02-25T19:30:46.160628+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [db500696-c393-4590-a423-b92fba5e27cc:2026-02-25T19:30:52.963129+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [838d19a1-942f-447a-843b-5263577632b2:2026-02-25T19:30:53.315515+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [40206478-4469-4700-b98b-d70fcf8efc0d:2026-02-25T19:31:04.849773+0200 - ERROR - log_middleware - Request to /currency/exchange/USD failed with exception could not convert string to float: '20,546']
+Log: [b7313518-6354-4e0e-8082-c57fb42c3159:2026-02-25T19:32:02.190200+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [b6c73089-c43b-4256-bf19-8014e0671d31:2026-02-25T19:32:02.420339+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [ac0e1962-aa07-4093-8f09-8c83b99eb9b1:2026-02-25T19:32:08.497958+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [d3ddd23f-408a-4b7d-8977-1fc44aa4e183:2026-02-25T19:32:08.834477+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [9078e9bd-4c8e-4f0f-9e01-3b73e6b176f5:2026-02-25T19:32:18.679833+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange/USD]
+Log: [c0cb50de-31e9-406e-a6ba-7d557b2b21cd:2026-02-25T19:32:30.354745+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange/USD]
+Log: [c314b157-7d59-434a-8816-68bde6d611eb:2026-02-25T19:37:24.139858+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [3c2d7193-a817-47f3-aae9-39dd67465b81:2026-02-25T19:37:24.399347+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [4caa7f23-e884-4843-96a1-f02afb9f2573:2026-02-25T19:37:33.932517+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [b5722d7c-9c0c-4e79-9925-bd1f81a048ba:2026-02-25T19:37:34.270885+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [48bc8d26-31ec-4449-b480-bd54ac880fb8:2026-02-25T19:37:42.745878+0200 - INFO - log_middleware - Succesfully accessed /currency/USD]
+Log: [bb59df87-910e-42f4-bc07-c2a9456c38b9:2026-02-25T19:37:57.693455+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange/usd]
+Log: [3daf6c0f-2974-41e3-b739-13c8628f2cda:2026-02-25T19:39:58.066398+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [8e0728d7-ec7b-4dc2-b3d9-de0f4aa36738:2026-02-25T19:39:58.320596+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [441aed17-1520-4073-b490-ff124bd9c3dd:2026-02-25T19:40:04.868185+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [a3cda627-4429-4eba-995d-c31bde986ef2:2026-02-25T19:40:05.237041+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [de9ea4ba-19b9-41ca-86fe-9ccf4ae4301d:2026-02-25T19:40:15.031436+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange/USD]
+Log: [5bad8133-4916-4599-878e-a74e4d8e9bb0:2026-02-25T19:42:22.598191+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange]
+Log: [26be7c6a-c022-4551-a1ee-78cc1070891e:2026-02-25T19:43:03.380074+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [7f38bf2e-202e-4197-81a7-a0652efb0575:2026-02-25T19:43:03.694013+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [56eace29-4eaa-470a-b3ef-f2263aac7932:2026-02-25T19:43:13.335986+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [92f27ad8-3234-46ff-be57-ef588905a18f:2026-02-25T19:43:13.685759+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [99bc091d-b03c-44e0-940b-669d0e0d7172:2026-02-25T19:43:17.388272+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [c0cd62d9-47d9-4c1e-ab7d-2ed2357373eb:2026-02-25T19:43:35.633645+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [022306e6-8da7-420a-bcb2-7fa376330dff:2026-02-25T19:43:35.809614+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [6c83b834-87ec-4677-9580-031188da823d:2026-02-25T19:43:56.293620+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [fb13a199-d762-4621-baa6-4b8ab213d729:2026-02-25T19:43:56.616383+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [1b6a38a1-9f7f-4155-af2e-90bab79821df:2026-02-25T19:44:00.055567+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [574d3a39-c6c2-4b0b-a823-43f47c70f0e6:2026-02-25T19:44:40.042305+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [7ce2f2cf-6bab-4c0b-b1d6-09d0e8e72c48:2026-02-25T19:44:40.331625+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [17a24b84-a9a8-4788-b20c-ea620ce13c13:2026-02-25T19:44:48.045316+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [0ea7ec85-d7eb-4522-ae9a-db7f538ae330:2026-02-25T19:44:48.382797+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [6e447137-1262-4a7d-b807-c253db7272ed:2026-02-25T19:47:37.209802+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [87ecc75c-5dad-458e-bd66-f2c52213a330:2026-02-25T19:53:35.807245+0200 - INFO - log_middleware - Succesfully accessed /docs]
+Log: [f568944c-fd5c-4b3d-b752-2a1f7c43b619:2026-02-25T19:53:36.060577+0200 - INFO - log_middleware - Succesfully accessed /openapi.json]
+Log: [66068775-f3b9-4720-bea8-88c43391f3b1:2026-02-25T19:53:41.129564+0200 - INFO - log_middleware - Succesfully accessed /auth/login]
+Log: [f6e1302e-2656-46cb-aa08-7ac3013656b5:2026-02-25T19:53:41.454579+0200 - INFO - log_middleware - Succesfully accessed /auth/login/]
+Log: [4ad8351d-2314-4ae3-bb69-bec98229d033:2026-02-25T19:53:53.565984+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange/USD]
+Log: [a17acc85-33b0-4df7-8fd3-90a5714f0b34:2026-02-25T19:54:02.306546+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange/USD]
+Log: [6f864333-6e6b-4941-8f41-f9015138db78:2026-02-26T15:15:19.540415+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [8e05bd26-3715-4b59-99f5-39df9beda1ae:2026-02-26T15:16:46.341574+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [f3667e73-8993-4f7f-bc94-8fd7553248fc:2026-02-26T15:17:35.419874+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [02868c5d-2ff4-4292-968e-6eb9356967d7:2026-02-26T15:19:13.606616+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [7aee1675-da82-43d6-9989-08041c539a0a:2026-02-26T15:23:05.244392+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [1b1a7531-b8e6-4323-a7d3-832c952653c5:2026-02-26T15:30:05.759919+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [9cde8376-c9f9-47b5-bc40-b12e095ead01:2026-02-26T15:35:05.275091+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [6f89ac68-ba8c-4449-a325-caa681649784:2026-02-26T15:39:17.620967+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [c18cf6fc-eabc-4783-a385-6b862f8a1e97:2026-02-26T15:39:51.593771+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [cdb138c0-6fef-470c-afe3-250689fd5ada:2026-02-26T15:40:22.016375+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [71b8b1f6-9008-41bf-93fe-76eeb73b50b2:2026-02-26T15:40:52.850274+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [28c3a933-321a-4ecd-877c-dc1f7f31577f:2026-02-26T15:43:01.574548+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [d699f4a2-ce6c-4ce1-9aa9-18fb03f3ec67:2026-02-26T15:45:33.130780+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [9b646d99-1538-4c5c-9e8e-13737192d054:2026-02-26T15:45:33.137454+0200 - INFO - log_middleware - Succesfully accessed /currency/exchange/EUR]
+Log: [118962e1-abbf-4a3a-bad0-252aa1e48e1e:2026-02-26T15:45:44.383205+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [a7e0a14a-283d-4b32-83a1-55365553da41:2026-02-26T15:45:46.860940+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [902b1a69-6a1a-4c79-9732-6a75c65cc723:2026-02-26T15:46:23.946518+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [6905299b-84d4-4651-b688-8a80eb4e9b67:2026-02-26T15:46:25.262649+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [6128a46c-d35b-4610-9aef-ee9a343de072:2026-02-26T15:53:13.544207+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [d3cc244a-adb5-4a58-a493-65207bfa454a:2026-02-26T15:53:13.548869+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [5c8deaa5-7b99-4ac0-b120-384ad6312878:2026-02-26T16:06:22.979731+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [6e56a4d8-2fb5-4f85-bf9f-7d13e0962323:2026-02-26T16:06:22.986332+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [6600d935-1e87-426f-8b9b-9f781c2a5759:2026-02-26T16:17:41.867646+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [e494541d-0f59-4353-9566-2edc915cbd10:2026-02-26T16:17:41.873116+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [f28420af-36d1-445a-9490-ca214a209f56:2026-02-26T16:20:22.673530+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [71b1400b-036d-47ec-a206-749a25ebb3e4:2026-02-26T16:20:22.679423+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [5af98b7b-c615-471d-8c80-58a20899d401:2026-02-26T16:20:43.446895+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [d62b5549-d134-4f32-a2be-d2c949ba26f9:2026-02-26T16:20:43.452110+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [95cde074-4295-403c-a435-6c579d8d3065:2026-02-26T16:21:19.510463+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [8c154d83-b1d8-4103-a246-3f5b2a0cfe13:2026-02-26T16:21:19.515814+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [42831e58-a43f-474b-9bcb-976ba3c7fd50:2026-02-26T16:21:28.474078+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [8a243b31-7138-4dc8-b133-48f14d34bb49:2026-02-26T16:21:28.479943+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [bad6f0b8-45ad-4f75-b072-2bf220ff87b3:2026-02-26T16:22:13.403130+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [d1ad67d5-aef6-4e0f-a39e-c435c3ecb4be:2026-02-26T16:22:13.407839+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [e129051e-3028-46b6-8aee-4c1926ef1cc8:2026-02-26T16:22:17.569249+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [f6b1f699-40d8-4dbf-b429-110cfe014f86:2026-02-26T16:22:17.574616+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [622ff3cf-c95e-4955-8b04-47ba18a24de1:2026-02-26T16:29:33.986682+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [ff049996-a4e8-44fe-99f1-9a994533e409:2026-02-26T16:29:33.992041+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [c3b951e5-f66c-4746-bd28-a41546bd9fb5:2026-02-26T16:29:54.763331+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [314d1724-1a23-4ad7-bfc0-48294deebcee:2026-02-26T16:29:54.768435+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [b30a2550-8137-49b3-9963-639d9fe36486:2026-02-26T16:30:05.779139+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [613d8ce5-5fdf-4255-8396-6360214368e4:2026-02-26T16:30:05.784237+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [5b1abfb5-a4cd-480a-8adf-38da33e7a5b2:2026-02-26T16:34:22.526316+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [9589035f-ee77-4793-a707-5a62f7d23288:2026-02-26T16:34:22.531384+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [59de8acf-41f3-43dc-9dbc-b05251b730d3:2026-02-26T16:48:14.793658+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [2ec21ead-c3d5-4708-bb14-0f4b6b9bc676:2026-02-26T16:48:14.798653+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [8c4ddfa6-efb4-4235-b76a-6ef6c63bf6f4:2026-02-26T16:48:30.326173+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [96ce1905-f620-41f8-9263-2bbf3286b504:2026-02-26T16:48:30.331127+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [cfbd326f-945b-4212-b1b0-f1d4f4b0df64:2026-02-26T16:48:57.939869+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [bd9216ed-db70-4626-9ba6-c1c9cf9d6e55:2026-02-26T16:48:57.945914+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [045ec633-8828-4e34-8008-9a897d5305ed:2026-02-26T16:51:44.089205+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [f6e1a25e-0538-4e24-856b-1e8cc78416f4:2026-02-26T16:51:44.095478+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [b9fbb019-6d87-480a-91f1-415d7137403b:2026-03-01T13:00:57.151169+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [c62efc79-e680-464a-900b-ea0bd70c494c:2026-03-01T13:00:57.168553+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [c7078fbf-92fa-4827-a873-2295769a6041:2026-03-01T13:00:57.185393+0200 - INFO - log_middleware - Succesfully accessed /auth/register]
+Log: [f80308b2-bb8e-4844-afa2-445f105f5fe9:2026-03-01T13:01:05.402239+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [acf42a56-4d40-4f0f-ac0d-03ecb202ab67:2026-03-01T13:01:05.416836+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [660b2d02-38b9-413b-881e-8d4fe71e4b3b:2026-03-01T13:01:05.439790+0200 - INFO - log_middleware - Succesfully accessed /auth/register]
+Log: [21d7e148-be34-4c13-8bc8-5179604c4ecc:2026-03-01T13:05:13.962649+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [264c6042-2f88-49a0-a839-7a9ed8daa388:2026-03-01T13:05:13.969263+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [a858b9d0-b86e-4ff4-817c-c25bc66d0607:2026-03-01T13:05:14.371408+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [9f7d9e88-bf85-45dc-b6ad-2895f640cca0:2026-03-01T13:05:34.996697+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [660c0cf7-2780-4fff-b67b-bf6ed5dee47b:2026-03-01T13:05:35.002742+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [8c26a5a8-d4f1-4e5a-9eba-1ade68069f13:2026-03-01T13:05:35.394812+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [2edacca4-a674-4158-aac1-dbaff4f00b5c:2026-03-01T13:06:56.032421+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [13213df2-5e36-4af9-bcb7-cf7781cec18c:2026-03-01T13:06:56.038134+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [e01c2a11-e137-41ff-8ea8-1da6e7ca018c:2026-03-01T13:06:56.427323+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [8e24481d-9a28-40be-be05-8a7ce5242eb6:2026-03-01T13:07:10.352627+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [bec75667-40cd-4812-bead-7cc77f1a33fa:2026-03-01T13:07:10.358688+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [187f6497-94b4-4565-b49e-4e7542f6fd54:2026-03-01T13:07:10.754065+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [99a6755c-b388-4d34-adfb-843499bc3792:2026-03-01T13:08:28.108065+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [13e5c8f2-414b-4c78-82dd-562d0340cdfe:2026-03-01T13:08:28.113538+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [c26ff39a-06dc-4975-ba4d-250576d6536c:2026-03-01T13:08:28.550312+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [973da4b5-dd9b-4367-b32f-e9c75fb2cc72:2026-03-01T13:10:19.890176+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [971decc1-a863-48e5-85b3-19cc571b2b00:2026-03-01T13:10:19.900601+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [d37bfb65-1b2b-4dbe-965c-43147d4b6fa6:2026-03-01T13:10:20.342050+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [963080d2-0cef-47ba-81ad-70e4022df51e:2026-03-01T13:10:20.742535+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [35ac0cfa-b0ae-4436-9fa3-18cc1b3318d5:2026-03-01T13:10:20.745988+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [e52162c2-199a-4507-a6f1-9418a300f544:2026-03-01T13:10:30.939775+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [e6c7b8da-dc32-4984-b820-8fb9d58f6846:2026-03-01T13:10:30.945370+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [531c2f15-ed10-480f-8394-a5580b0497e1:2026-03-01T13:10:31.386097+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [38911bef-3cdb-446b-988b-9834b349680e:2026-03-01T13:10:31.777617+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [53de855e-dcc2-4560-ad90-fa8ea7af3056:2026-03-01T13:10:31.781034+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [e3317e55-7f5e-46c3-9dae-f342c5c60463:2026-03-01T13:10:42.098486+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [0da8c1a8-6525-437f-a2ba-1e343ae52f4f:2026-03-01T13:10:42.104679+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [93d22166-c024-4f29-9f86-1baf58aa1631:2026-03-01T13:10:42.534493+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [99d88e3a-a0c2-4794-ab22-500783f24bd0:2026-03-01T13:10:42.936619+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [d4ec8183-159a-47a5-b6d0-fae8eb809f25:2026-03-01T13:10:42.940012+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [299a8444-d4d0-47f7-a0c6-7fcb4b7d3e77:2026-03-01T13:16:21.071550+0200 - INFO - log_middleware - Succesfully accessed /currency/list]
+Log: [4c298049-ed63-4089-801b-2e387f2db0f0:2026-03-01T13:16:21.082812+0200 - INFO - log_middleware - Succesfully accessed /currency/EUR]
+Log: [8ea773d3-1534-4de9-bd5f-6e62a84df19f:2026-03-01T13:16:21.520755+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [aabff4e9-e4a0-4496-be75-22332debc1f3:2026-03-01T13:16:21.931756+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [ae53b694-5e8e-4b90-88e2-630db01e3d19:2026-03-01T13:16:21.935163+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+Log: [c59b0394-ae76-480d-bd04-5ccc59e3e209:2026-03-01T13:16:21.940930+0200 - INFO - log_middleware - Succesfully accessed /auth/register/]
+[2026-03-02 18:45:20.552] INFO 6b1dda42-18d9-463b-a775-07e45f371c34 GET /currency/list -> 200 (1.6 ms)
+[2026-03-02 18:45:20.559] INFO 65fe1414-6233-4e9b-98c7-d592a551f80a GET /currency/EUR -> 200 (1.9 ms)
+[2026-03-02 18:45:20.907] INFO - Create user: alice
+[2026-03-02 18:45:20.908] INFO ab51bde9-b70b-4597-835f-f2cc1ccfa5fb POST /auth/register/ -> 201 (336.5 ms)
+[2026-03-02 18:45:21.227] INFO - Create user: bob
+[2026-03-02 18:45:21.228] INFO d196908d-3b03-4e22-bcd3-e0f9af5c8959 POST /auth/register/ -> 201 (314.5 ms)
+[2026-03-02 18:45:21.231] WARNING 6a3ff22d-a7c8-42d7-bf2b-2b5337749553 POST /auth/register/ -> 409 (1.9 ms)
+[2026-03-02 18:45:21.237] WARNING b51ca2a6-2e80-4d0f-9fae-306105b7a88e POST /auth/register/ -> 422 (1.2 ms)
+[2026-03-02 18:46:16.737] INFO 8692414d-7815-4248-a82e-490590bdfd9c GET / -> 200 (1.2 ms)
+[2026-03-02 18:46:17.388] WARNING 41c92bee-45c4-4d0d-a310-882e3333ac65 GET /favicon.ico -> 404 (0.4 ms)
+[2026-03-02 18:46:22.680] INFO 60f3bdd3-b5fa-49fd-a310-50150c7a6467 GET /docs -> 200 (0.3 ms)
+[2026-03-02 18:46:23.023] INFO 7e5dda9f-a7e1-4500-ba6b-d3e3828a8644 GET /openapi.json -> 200 (18.3 ms)
+[2026-03-02 18:46:23.184] INFO 56f4cf70-ec77-47c6-9790-bed9042232c8 GET /docs -> 200 (0.3 ms)
+[2026-03-02 18:46:23.400] INFO 14304ae1-d27a-468e-941a-5f16fe8d7928 GET /openapi.json -> 200 (0.4 ms)
+[2026-03-02 18:46:43.166] INFO - Create user: bobrik
+[2026-03-02 18:46:43.167] INFO 696bdbfa-4fb9-4bdd-b16c-344ce0e5488c POST /auth/register/ -> 201 (358.6 ms)
+[2026-03-02 18:47:42.414] INFO 6b251ed4-c836-4134-a2c6-4d24d7755823 GET /currency/list -> 200 (1.6 ms)
+[2026-03-02 18:47:42.421] INFO 97b858bf-dc4c-40b9-89a3-8f1005076606 GET /currency/EUR -> 200 (1.6 ms)
+[2026-03-02 18:47:42.786] INFO - Create user: alice
+[2026-03-02 18:47:42.786] INFO cd60cd50-a12a-4998-8fa0-1cc190b8fb8b POST /auth/register/ -> 201 (353.0 ms)
+[2026-03-02 18:47:43.117] INFO - Create user: bob
+[2026-03-02 18:47:43.118] INFO f11442ca-6d94-4479-8ccf-4521b5a44514 POST /auth/register/ -> 201 (325.8 ms)
+[2026-03-02 18:47:43.121] WARNING 1c2b2e64-3ff2-4d52-8809-2ce227abf61d POST /auth/register/ -> 409 (2.1 ms)
+[2026-03-02 18:47:43.126] WARNING 45727da1-80cf-43c7-8421-aea0d778dbd7 POST /auth/register/ -> 422 (0.7 ms)
+[2026-03-02 18:55:13.407] INFO e2f576bc-55fc-4c7e-aff0-763d387e8335 GET /currency/list -> 200 (4.2 ms)
+[2026-03-02 18:55:13.419] INFO ae8f9f99-2852-4571-9cfe-47449104f4bb GET /currency/EUR -> 200 (1.6 ms)
+[2026-03-02 18:55:13.766] INFO - Create user: alice
+[2026-03-02 18:55:13.766] INFO a9300de8-3098-40ad-b3a5-b789923fc0a5 POST /auth/register/ -> 201 (335.4 ms)
+[2026-03-02 18:55:14.088] INFO - Create user: bob
+[2026-03-02 18:55:14.088] INFO afdd55d2-153d-414d-9cc8-a0cb1d8117ed POST /auth/register/ -> 201 (317.4 ms)
+[2026-03-02 18:55:14.092] WARNING dba49161-abb0-4418-a2a6-f438bb16bbb5 POST /auth/register/ -> 409 (2.5 ms)
+[2026-03-02 18:55:14.097] WARNING 8bcf7edd-2da1-4165-9d1e-654724a80c3e POST /auth/register/ -> 422 (0.6 ms)
+[2026-03-02 18:55:31.487] INFO 2a1e525e-e782-403b-a5ce-d3ec89e9542d POST /auth/login -> 307 (0.6 ms)
+[2026-03-02 18:55:31.799] INFO - Authenticate user: bobrik
+[2026-03-02 18:55:31.812] INFO 72328ace-f2f8-42b2-9fef-06f929c6b084 POST /auth/login/ -> 200 (317.6 ms)
+[2026-03-02 18:55:47.354] ERROR f4ce6607-df36-4ecf-a1c6-717300be2631 GET /currency/exchange/USD -> 500 (562.7 ms)
+Traceback (most recent call last):
+
+  File "<string>", line 1, in <module>
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               │     │   └ 4
+               │     └ 7
+               └ <function _main at 0x7fd33656e5c0>
+  File "/usr/lib/python3.12/multiprocessing/spawn.py", line 135, in _main
+    return self._bootstrap(parent_sentinel)
+           │    │          └ 4
+           │    └ <function BaseProcess._bootstrap at 0x7fd336650900>
+           └ <SpawnProcess name='SpawnProcess-1' parent=12918 started>
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+    │    └ <function BaseProcess.run at 0x7fd33663be20>
+    └ <SpawnProcess name='SpawnProcess-1' parent=12918 started>
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    │    │        │    │        │    └ {'config': <uvicorn.config.Config object at 0x7fd335aa1f10>, 'target': <bound method Server.run of <uvicorn.server.Server obj...
+    │    │        │    │        └ <SpawnProcess name='SpawnProcess-1' parent=12918 started>
+    │    │        │    └ ()
+    │    │        └ <SpawnProcess name='SpawnProcess-1' parent=12918 started>
+    │    └ <function subprocess_started at 0x7fd3358be840>
+    └ <SpawnProcess name='SpawnProcess-1' parent=12918 started>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/uvicorn/_subprocess.py", line 80, in subprocess_started
+    target(sockets=sockets)
+    │              └ [<socket.socket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 8000)>]
+    └ <bound method Server.run of <uvicorn.server.Server object at 0x7fd33590aab0>>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/uvicorn/server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x7fd335aa9940>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x7fd335aa1f10>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x7fd33590aab0>
+           │           │    │             └ [<socket.socket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 8000)>]
+           │           │    └ <function Server.serve at 0x7fd3358bdbc0>
+           │           └ <uvicorn.server.Server object at 0x7fd33590aab0>
+           └ <function run at 0x7fd335c23600>
+  File "/usr/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fd3365c84a0>
+           │      └ <function Runner.run at 0x7fd335c8ed40>
+           └ <asyncio.runners.Runner object at 0x7fd335ac6e10>
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7fd335c8c900>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fd335ac6e10>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7fd335c8c860>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7fd335c8e660>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7fd335c12ca0>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/uvicorn/protocols/http/h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7fd3359913a0>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fd3327730b0>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fd3327730b0>>
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+                 │    └ <fastapi.applications.FastAPI object at 0x7fd334b21a90>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7fd3359913a0>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/fastapi/applications.py", line 1135, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fd3327730b0>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fd3327730b0>>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fd3327730b0>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fd3327730b0>>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7fd33270ee10>
+          └ <fastapi.applications.FastAPI object at 0x7fd334b21a90>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x7fd332781b20>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fd3327730b0>>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7fd33270ee70>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7fd33270ee10>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+                     │    │             │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7fd332781a80>
+                     │    │             └ <starlette.middleware.base._CachedRequest object at 0x7fd332772a20>
+                     │    └ <function log_middleware at 0x7fd33270a660>
+                     └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7fd33270ee70>
+
+> File "/home/user/PycharmProjects/Exchange_currency/main.py", line 25, in log_middleware
+    response = await call_next(request)
+                     │         └ <starlette.middleware.base._CachedRequest object at 0x7fd332772a20>
+                     └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7fd332781a80>
+
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+          │            │       │            │       └ <attribute '__context__' of 'BaseException' objects>
+          │            │       │            └ KeyError('code')
+          │            │       └ <attribute '__cause__' of 'BaseException' objects>
+          │            └ KeyError('code')
+          └ KeyError('code')
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/middleware/base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+          │    │   │      │                      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7fd332781bc0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7fd33270e300>
+          └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7fd33270ee70>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7fd332781bc0>
+          │                            │    │    │     │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    │    └ <starlette.requests.Request object at 0x7fd334c15040>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7fd3328e05c0>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7fd33270e300>
+          └ <function wrap_app_handling_exceptions at 0x7fd334b50400>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fd332781f80>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7fd3328e05c0>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fd332781f80>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <fastapi.routing.APIRouter object at 0x7fd33289ff80>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7fd3328e05c0>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fd332781f80>
+          │    │                │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x7fd33289ff80>>
+          └ <fastapi.routing.APIRouter object at 0x7fd33289ff80>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fd332781f80>
+          │     │      │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │     └ <function Route.handle at 0x7fd334b519e0>
+          └ APIRoute(path='/currency/exchange/{code}', name='exchange_currencies', methods=['GET'])
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fd332781f80>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │    └ <function request_response.<locals>.app at 0x7fd33270afc0>
+          └ APIRoute(path='/currency/exchange/{code}', name='exchange_currencies', methods=['GET'])
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fd332781f80>
+          │                            │    │        │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          │                            │    └ <starlette.requests.Request object at 0x7fd3327a12e0>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x7fd332782020>
+          └ <function wrap_app_handling_exceptions at 0x7fd334b50400>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fd332781ee0>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fd33270bf60>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('127.0.0.1', 8000), 'cl...
+          └ <function request_response.<locals>.app.<locals>.app at 0x7fd332782020>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 101, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x7fd3327a12e0>
+                     └ <function get_request_handler.<locals>.app at 0x7fd33270b100>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x7fd334b53880>
+  File "/home/user/PycharmProjects/Exchange_currency/.venv/lib/python3.12/site-packages/fastapi/routing.py", line 243, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'user': ResponseUser(id=3, username='bobrik'), 'params': ExchangeCurrency(value=100.0), 'code': 'USD'}
+                 │         └ <function exchange_currencies at 0x7fd332af47c0>
+                 └ Dependant(path_params=[ModelField(field_info=Path(PydanticUndefined), name='code', mode='validation', config=None)], query_pa...
+
+  File "/home/user/PycharmProjects/Exchange_currency/project/app/api/endpoints/currency.py", line 17, in exchange_currencies
+    logger.info("{} exchanged currency {} ({})", user.username, exchange_info["result"], exchange_info["code"])
+    │      │                                     │    │         │                        └ {'from': 'CZK', 'to': 'USD', 'amount_czk': 100.0, 'rate_czk_for_quantity': 20.737, 'quantity': 1, 'result': 4.822}
+    │      │                                     │    │         └ {'from': 'CZK', 'to': 'USD', 'amount_czk': 100.0, 'rate_czk_for_quantity': 20.737, 'quantity': 1, 'result': 4.822}
+    │      │                                     │    └ 'bobrik'
+    │      │                                     └ ResponseUser(id=3, username='bobrik')
+    │      └ <function Logger.info at 0x7fd332beeac0>
+    └ <loguru.logger handlers=[(id=1, level=20, sink=<stdout>), (id=2, level=20, sink='logs/app.log')]>
+
+KeyError: 'code'
+[2026-03-02 18:56:51.624] INFO e437a367-5e35-42ca-98e3-f0eaf6933c4a GET /docs -> 200 (0.3 ms)
+[2026-03-02 18:56:51.891] INFO b664dc02-9808-41cc-8477-18e209965a45 GET /openapi.json -> 200 (16.8 ms)
+[2026-03-02 18:57:00.486] INFO 8b1b557a-d88d-4e9e-a939-16186e766cbc POST /auth/login -> 307 (0.2 ms)
+[2026-03-02 18:57:00.793] INFO - Authenticate user: oleg
+[2026-03-02 18:57:00.797] INFO 8883440c-27b8-496c-ae77-ad5968729479 POST /auth/login/ -> 200 (306.4 ms)
+[2026-03-02 18:57:10.251] INFO - oleg exchanged currency 4.822 (USD)
+[2026-03-02 18:57:10.252] INFO 56b3c983-a31b-4082-9b72-b80749ec6506 GET /currency/exchange/USD -> 200 (273.4 ms)
+[2026-03-02 18:58:04.993] INFO 0b563010-5b58-4edf-8d26-0522ecfc545c GET /currency/list -> 200 (1.5 ms)
+[2026-03-02 18:58:04.998] INFO f69318f7-0176-49c1-a704-9b65e46f4f0f GET /currency/EUR -> 200 (0.9 ms)
+[2026-03-02 18:58:05.339] INFO - Create user: alice
+[2026-03-02 18:58:05.340] INFO a47ef662-3f3a-4fa9-a2e9-a7b331680e81 POST /auth/register/ -> 201 (333.7 ms)
+[2026-03-02 18:58:05.651] INFO - Create user: bob
+[2026-03-02 18:58:05.651] INFO 9b33a959-843d-4e49-97d8-ca7aca93b5cf POST /auth/register/ -> 201 (306.5 ms)
+[2026-03-02 18:58:05.655] WARNING 9bf5e7ea-1b06-4971-93c0-06af687eaa3d POST /auth/register/ -> 409 (2.5 ms)
+[2026-03-02 18:58:05.660] WARNING b8192df3-e94e-41eb-b74e-070df878a6f6 POST /auth/register/ -> 422 (0.7 ms)
+[2026-03-02 17:45:15.051] INFO fbe68013-92bb-48bd-81a8-3fc78f03cb11 GET /docs -> 200 (0.6 ms)
+[2026-03-02 17:45:15.362] INFO 8ad1e1c8-b43e-4781-bdaf-234dcf347157 GET /openapi.json -> 200 (20.5 ms)
+[2026-03-02 17:45:17.185] INFO 8604d458-9867-4af8-88a4-16a939dc1742 GET /docs -> 200 (0.6 ms)
+[2026-03-02 17:45:17.327] INFO a195b8a2-1efe-4b2e-b1d1-004395ac2cab GET /openapi.json -> 200 (0.5 ms)
+[2026-03-02 17:46:44.557] INFO 6a6ddbad-a1a7-4070-8b31-4db800ef4d8c POST /auth/login -> 307 (0.7 ms)
+[2026-03-02 17:46:44.684] ERROR 6a04c813-f563-44c8-a800-86a3ae1e26c3 POST /auth/login/ -> 500 (115.0 ms)
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 526, in _prepare_and_execute
+    prepared_stmt, attributes = await adapt_connection._prepare(
+                                      │                └ <function AsyncAdapt_asyncpg_connection._prepare at 0x7f2fc61f36a0>
+                                      └ <AdaptedConnection <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 773, in _prepare
+    prepared_stmt = await self._connection.prepare(
+                          │    └ <member '_connection' of 'AdaptedConnection' objects>
+                          └ <AdaptedConnection <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>>
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/connection.py", line 638, in prepare
+    return await self._prepare(
+                 │    └ <function Connection._prepare at 0x7f2fc6133100>
+                 └ <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/connection.py", line 657, in _prepare
+    stmt = await self._get_statement(
+                 │    └ <function Connection._get_statement at 0x7f2fc6132de0>
+                 └ <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/connection.py", line 443, in _get_statement
+    statement = await self._protocol.prepare(
+                      │    └ <member '_protocol' of 'Connection' objects>
+                      └ <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>
+  File "asyncpg/protocol/protocol.pyx", line 165, in prepare
+    return await waiter
+
+asyncpg.exceptions.UndefinedTableError: relation "user" does not exist
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x7f2fc6805800>
+    │    └ <sqlalchemy.dialects.postgresql.asyncpg.PGDialect_asyncpg object at 0x7f2fc6ab92b0>
+    └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4ccea50>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('oleg',)
+    │      │       └ 'SELECT "user".id, "user".username, "user".hashed_password \nFROM "user" \nWHERE "user".username = $1::VARCHAR'
+    │      └ <function AsyncAdapt_asyncpg_cursor.execute at 0x7f2fc61f2a20>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           │       │             └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d64820>
+           │       └ <attribute 'parent' of 'greenlet.greenlet' objects>
+           └ <_AsyncIoGreenlet object at 0x7f2fc4d4fb80 (otid=0x7f2fc7206bb0) dead>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+                  └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d64820>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+    │    └ <function AsyncAdapt_asyncpg_cursor._handle_exception at 0x7f2fc61f2840>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+    │    │                                   └ UndefinedTableError('relation "user" does not exist')
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+          │                     └ UndefinedTableError('relation "user" does not exist')
+          └ ProgrammingError('<class \'asyncpg.exceptions.UndefinedTableError\'>: relation "user" does not exist')
+
+sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError: <class 'asyncpg.exceptions.UndefinedTableError'>: relation "user" does not exist
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "/usr/local/bin/uvicorn", line 6, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function Command.main at 0x7f2fc7ff4720>
+           └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7f2fc8f9bbf0>
+         │    └ <function Command.invoke at 0x7f2fc7ff4400>
+         └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │   │      │    │           └ <click.core.Context object at 0x7f2fc8f9bbf0>
+           │   │      │    └ <function main at 0x7f2fc7fab420>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7f2fc8003600>
+           └ <click.core.Context object at 0x7f2fc8f9bbf0>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │         └ ()
+           └ <function main at 0x7f2fc7fab420>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 424, in main
+    run(
+    └ <function run at 0x7f2fc805fd80>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 594, in run
+    server.run()
+    │      └ <function Server.run at 0x7f2fc805f600>
+    └ <uvicorn.server.Server object at 0x7f2fc80e9670>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x7f2fc7ff3100>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x7f2fc8fac440>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x7f2fc80e9670>
+           │           │    │             └ None
+           │           │    └ <function Server.serve at 0x7f2fc805f6a0>
+           │           └ <uvicorn.server.Server object at 0x7f2fc80e9670>
+           └ <function run at 0x7f2fc8cd77e0>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7f2fc7f73ca0>
+           │      └ <function Runner.run at 0x7f2fc82b7560>
+           └ <asyncio.runners.Runner object at 0x7f2fc905c950>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /usr/local/lib/python3.12/site-packages/uvicorn/server.py:71> wai...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7f2fc82b51c0>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7f2fc905c950>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7f2fc82b5120>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7f2fc82b6f20>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7f2fc8ced300>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/protocols/http/h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7f2fc4d9f1a0>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4cccec0>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4cccec0>>
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+                 │    └ <fastapi.applications.FastAPI object at 0x7f2fc72edf40>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7f2fc4d9f1a0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/applications.py", line 1135, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4cccec0>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4cccec0>>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+  File "/usr/local/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4cccec0>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4cccec0>>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7f2fc51991f0>
+          └ <fastapi.applications.FastAPI object at 0x7f2fc72edf40>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x7f2fc4d52020>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4cccec0>>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f2fc4cbaed0>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7f2fc51991f0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+                     │    │             │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7f2fc4d51e40>
+                     │    │             └ <starlette.middleware.base._CachedRequest object at 0x7f2fc4ccd7f0>
+                     │    └ <function log_middleware at 0x7f2fc4d50900>
+                     └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f2fc4cbaed0>
+
+> File "/project/main.py", line 25, in log_middleware
+    response = await call_next(request)
+                     │         └ <starlette.middleware.base._CachedRequest object at 0x7f2fc4ccd7f0>
+                     └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7f2fc4d51e40>
+
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+          │            │       │            │       └ <attribute '__context__' of 'BaseException' objects>
+          │            │       │            └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+          │            │       └ <attribute '__cause__' of 'BaseException' objects>
+          │            └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+          └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+          │    │   │      │                      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7f2fc4d51f80>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7f2fc4cba3f0>
+          └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f2fc4cbaed0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7f2fc4d51f80>
+          │                            │    │    │     │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    │    └ <starlette.requests.Request object at 0x7f2fc4cccda0>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f2fc501a600>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7f2fc4cba3f0>
+          └ <function wrap_app_handling_exceptions at 0x7f2fc7339940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc4bf02c0>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f2fc501a600>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc4bf02c0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <fastapi.routing.APIRouter object at 0x7f2fc4f501a0>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f2fc501a600>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc4bf02c0>
+          │    │                │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x7f2fc4f501a0>>
+          └ <fastapi.routing.APIRouter object at 0x7f2fc4f501a0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc4bf02c0>
+          │     │      │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │     └ <function Route.handle at 0x7f2fc733ade0>
+          └ APIRoute(path='/auth/login/', name='login', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc4bf02c0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <function request_response.<locals>.app at 0x7f2fc4d51080>
+          └ APIRoute(path='/auth/login/', name='login', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc4bf02c0>
+          │                            │    │        │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    └ <starlette.requests.Request object at 0x7f2fc4ccda90>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x7f2fc4bf00e0>
+          └ <function wrap_app_handling_exceptions at 0x7f2fc7339940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc4bf0040>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc4d51a80>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <function request_response.<locals>.app.<locals>.app at 0x7f2fc4bf00e0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 101, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x7f2fc4ccda90>
+                     └ <function get_request_handler.<locals>.app at 0x7f2fc4d50e00>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x7f2fc7160cc0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 243, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'db': <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7f2fc4cce180>, 'form_data': <fastapi.security.oauth2.OAuth2Pa...
+                 │         └ <function login at 0x7f2fc5032b60>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[], dependencies=[Dependant(path_p...
+
+  File "/project/project/app/api/endpoints/auth.py", line 65, in login
+    user = await authenticate_user(db=db, username=form_data.username, password=form_data.password)
+                 │                    │            │         │                  │         └ '123'
+                 │                    │            │         │                  └ <fastapi.security.oauth2.OAuth2PasswordRequestForm object at 0x7f2fc4cce4b0>
+                 │                    │            │         └ 'oleg'
+                 │                    │            └ <fastapi.security.oauth2.OAuth2PasswordRequestForm object at 0x7f2fc4cce4b0>
+                 │                    └ <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7f2fc4cce180>
+                 └ <function authenticate_user at 0x7f2fc63cf380>
+
+  File "/project/project/app/api/endpoints/auth.py", line 51, in authenticate_user
+    user = await db.scalar(select(User).where(User.username == username))
+                 │  │      │      │           │    │           └ 'oleg'
+                 │  │      │      │           │    └ <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7f2fc6109e40>
+                 │  │      │      │           └ <class 'project.app.api.models.user.User'>
+                 │  │      │      └ <class 'project.app.api.models.user.User'>
+                 │  │      └ <function select at 0x7f2fc68dda80>
+                 │  └ <function AsyncSession.scalar at 0x7f2fc63f6200>
+                 └ <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7f2fc4cce180>
+
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/ext/asyncio/session.py", line 505, in scalar
+    return await greenlet_spawn(
+                 └ <function greenlet_spawn at 0x7f2fc70ec860>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+             │       │      │   └ <built-in function exc_info>
+             │       │      └ <module 'sys' (built-in)>
+             │       └ <method 'throw' of 'greenlet.greenlet' objects>
+             └ <_AsyncIoGreenlet object at 0x7f2fc4d4fb80 (otid=0x7f2fc7206bb0) dead>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2399, in scalar
+    return self._execute_internal(
+           │    └ <function Session._execute_internal at 0x7f2fc651cae0>
+           └ <sqlalchemy.orm.session.Session object at 0x7f2fc4cb5940>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                   │      │                 └ <classmethod(<function AbstractORMCompileState.orm_execute_statement at 0x7f2fc65b4180>)>
+                   │      └ <class 'sqlalchemy.orm.context.ORMSelectCompileState'>
+                   └ typing.Any
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             │    └ <function Connection.execute at 0x7f2fc6742ca0>
+             └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4ccea50>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+           └ <bound method ClauseElement._execute_on_connection of <sqlalchemy.sql.selectable.Select object at 0x7f2fc625f8c0>>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           │          └ <function Connection._execute_clauseelement at 0x7f2fc6742fc0>
+           └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4ccea50>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          │    └ <function Connection._execute_context at 0x7f2fc67431a0>
+          └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4ccea50>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           │    └ <function Connection._exec_single_context at 0x7f2fc6743240>
+           └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4ccea50>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    │    └ <function Connection._handle_dbapi_exception at 0x7f2fc67434c0>
+    └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4ccea50>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+          │                    │              │                 └ ProgrammingError('<class \'asyncpg.exceptions.UndefinedTableError\'>: relation "user" does not exist')
+          │                    │              └ (<class 'sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError'>, ProgrammingError('<class \'async...
+          │                    └ <method 'with_traceback' of 'BaseException' objects>
+          └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x7f2fc6805800>
+    │    └ <sqlalchemy.dialects.postgresql.asyncpg.PGDialect_asyncpg object at 0x7f2fc6ab92b0>
+    └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4ccea50>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('oleg',)
+    │      │       └ 'SELECT "user".id, "user".username, "user".hashed_password \nFROM "user" \nWHERE "user".username = $1::VARCHAR'
+    │      └ <function AsyncAdapt_asyncpg_cursor.execute at 0x7f2fc61f2a20>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           │       │             └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d64820>
+           │       └ <attribute 'parent' of 'greenlet.greenlet' objects>
+           └ <_AsyncIoGreenlet object at 0x7f2fc4d4fb80 (otid=0x7f2fc7206bb0) dead>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+                  └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d64820>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+    │    └ <function AsyncAdapt_asyncpg_cursor._handle_exception at 0x7f2fc61f2840>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+    │    │                                   └ UndefinedTableError('relation "user" does not exist')
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc4bb46a0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+          │                     └ UndefinedTableError('relation "user" does not exist')
+          └ ProgrammingError('<class \'asyncpg.exceptions.UndefinedTableError\'>: relation "user" does not exist')
+
+sqlalchemy.exc.ProgrammingError: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.UndefinedTableError'>: relation "user" does not exist
+[SQL: SELECT "user".id, "user".username, "user".hashed_password 
+FROM "user" 
+WHERE "user".username = $1::VARCHAR]
+[parameters: ('oleg',)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+[2026-03-02 17:46:59.392] ERROR 86b65a55-9205-46e6-a055-65169704de76 POST /auth/register/ -> 500 (4.0 ms)
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 526, in _prepare_and_execute
+    prepared_stmt, attributes = await adapt_connection._prepare(
+                                      │                └ <function AsyncAdapt_asyncpg_connection._prepare at 0x7f2fc61f36a0>
+                                      └ <AdaptedConnection <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 773, in _prepare
+    prepared_stmt = await self._connection.prepare(
+                          │    └ <member '_connection' of 'AdaptedConnection' objects>
+                          └ <AdaptedConnection <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>>
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/connection.py", line 638, in prepare
+    return await self._prepare(
+                 │    └ <function Connection._prepare at 0x7f2fc6133100>
+                 └ <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/connection.py", line 657, in _prepare
+    stmt = await self._get_statement(
+                 │    └ <function Connection._get_statement at 0x7f2fc6132de0>
+                 └ <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>
+  File "/usr/local/lib/python3.12/site-packages/asyncpg/connection.py", line 443, in _get_statement
+    statement = await self._protocol.prepare(
+                      │    └ <member '_protocol' of 'Connection' objects>
+                      └ <asyncpg.connection.Connection object at 0x7f2fc4ca64e0>
+  File "asyncpg/protocol/protocol.pyx", line 165, in prepare
+    return await waiter
+
+asyncpg.exceptions.UndefinedTableError: relation "user" does not exist
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x7f2fc6805800>
+    │    └ <sqlalchemy.dialects.postgresql.asyncpg.PGDialect_asyncpg object at 0x7f2fc6ab92b0>
+    └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4e635c0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('oleg',)
+    │      │       └ 'SELECT "user".id, "user".username, "user".hashed_password \nFROM "user" \nWHERE "user".username = $1::VARCHAR'
+    │      └ <function AsyncAdapt_asyncpg_cursor.execute at 0x7f2fc61f2a20>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           │       │             └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d653f0>
+           │       └ <attribute 'parent' of 'greenlet.greenlet' objects>
+           └ <_AsyncIoGreenlet object at 0x7f2fc4122a40 (otid=0x7f2fc7206bb0) dead>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+                  └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d653f0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+    │    └ <function AsyncAdapt_asyncpg_cursor._handle_exception at 0x7f2fc61f2840>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+    │    │                                   └ UndefinedTableError('relation "user" does not exist')
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+          │                     └ UndefinedTableError('relation "user" does not exist')
+          └ ProgrammingError('<class \'asyncpg.exceptions.UndefinedTableError\'>: relation "user" does not exist')
+
+sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError: <class 'asyncpg.exceptions.UndefinedTableError'>: relation "user" does not exist
+
+
+The above exception was the direct cause of the following exception:
+
+
+Traceback (most recent call last):
+
+  File "/usr/local/bin/uvicorn", line 6, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function Command.main at 0x7f2fc7ff4720>
+           └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7f2fc8f9bbf0>
+         │    └ <function Command.invoke at 0x7f2fc7ff4400>
+         └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │   │      │    │           └ <click.core.Context object at 0x7f2fc8f9bbf0>
+           │   │      │    └ <function main at 0x7f2fc7fab420>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7f2fc8003600>
+           └ <click.core.Context object at 0x7f2fc8f9bbf0>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │         └ ()
+           └ <function main at 0x7f2fc7fab420>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 424, in main
+    run(
+    └ <function run at 0x7f2fc805fd80>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 594, in run
+    server.run()
+    │      └ <function Server.run at 0x7f2fc805f600>
+    └ <uvicorn.server.Server object at 0x7f2fc80e9670>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x7f2fc7ff3100>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x7f2fc8fac440>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x7f2fc80e9670>
+           │           │    │             └ None
+           │           │    └ <function Server.serve at 0x7f2fc805f6a0>
+           │           └ <uvicorn.server.Server object at 0x7f2fc80e9670>
+           └ <function run at 0x7f2fc8cd77e0>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7f2fc7f73ca0>
+           │      └ <function Runner.run at 0x7f2fc82b7560>
+           └ <asyncio.runners.Runner object at 0x7f2fc905c950>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /usr/local/lib/python3.12/site-packages/uvicorn/server.py:71> wai...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7f2fc82b51c0>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7f2fc905c950>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7f2fc82b5120>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7f2fc82b6f20>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7f2fc8ced300>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/protocols/http/h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7f2fc4d9f1a0>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4e62c30>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4e62c30>>
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+                 │    └ <fastapi.applications.FastAPI object at 0x7f2fc72edf40>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7f2fc4d9f1a0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/applications.py", line 1135, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4e62c30>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4e62c30>>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+  File "/usr/local/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4e62c30>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4e62c30>>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7f2fc51991f0>
+          └ <fastapi.applications.FastAPI object at 0x7f2fc72edf40>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x7f2fc4bf0220>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f2fc4e62c30>>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f2fc4cbaed0>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7f2fc51991f0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+                     │    │             │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7f2fc419d800>
+                     │    │             └ <starlette.middleware.base._CachedRequest object at 0x7f2fc4e626c0>
+                     │    └ <function log_middleware at 0x7f2fc4d50900>
+                     └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f2fc4cbaed0>
+
+> File "/project/main.py", line 25, in log_middleware
+    response = await call_next(request)
+                     │         └ <starlette.middleware.base._CachedRequest object at 0x7f2fc4e626c0>
+                     └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7f2fc419d800>
+
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+          │            │       │            │       └ <attribute '__context__' of 'BaseException' objects>
+          │            │       │            └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+          │            │       └ <attribute '__cause__' of 'BaseException' objects>
+          │            └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+          └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+          │    │   │      │                      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7f2fc419d6c0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7f2fc4cba3f0>
+          └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f2fc4cbaed0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7f2fc419d6c0>
+          │                            │    │    │     │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    │    └ <starlette.requests.Request object at 0x7f2fc4ccddc0>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f2fc501a600>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7f2fc4cba3f0>
+          └ <function wrap_app_handling_exceptions at 0x7f2fc7339940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc419da80>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f2fc501a600>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc419da80>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <fastapi.routing.APIRouter object at 0x7f2fc4f501a0>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f2fc501a600>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc419da80>
+          │    │                │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x7f2fc4f501a0>>
+          └ <fastapi.routing.APIRouter object at 0x7f2fc4f501a0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc419da80>
+          │     │      │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │     └ <function Route.handle at 0x7f2fc733ade0>
+          └ APIRoute(path='/auth/register/', name='register_user', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc419da80>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <function request_response.<locals>.app at 0x7f2fc4d50c20>
+          └ APIRoute(path='/auth/register/', name='register_user', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc419da80>
+          │                            │    │        │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    └ <starlette.requests.Request object at 0x7f2fc4e62e40>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x7f2fc419dbc0>
+          └ <function wrap_app_handling_exceptions at 0x7f2fc7339940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f2fc419dd00>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f2fc419d620>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <function request_response.<locals>.app.<locals>.app at 0x7f2fc419dbc0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 101, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x7f2fc4e62e40>
+                     └ <function get_request_handler.<locals>.app at 0x7f2fc4d50180>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x7f2fc7160cc0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 243, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'db': <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7f2fc4e63320>, 'create_user': CreateUser(username='oleg', pas...
+                 │         └ <function register_user at 0x7f2fc50328e0>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+  File "/project/project/app/api/endpoints/auth.py", line 28, in register_user
+    user = await db.scalar(select(User).where(User.username == create_user.username))
+                 │  │      │      │           │    │           │           └ 'oleg'
+                 │  │      │      │           │    │           └ CreateUser(username='oleg', password='oleg')
+                 │  │      │      │           │    └ <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7f2fc6109e40>
+                 │  │      │      │           └ <class 'project.app.api.models.user.User'>
+                 │  │      │      └ <class 'project.app.api.models.user.User'>
+                 │  │      └ <function select at 0x7f2fc68dda80>
+                 │  └ <function AsyncSession.scalar at 0x7f2fc63f6200>
+                 └ <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7f2fc4e63320>
+
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/ext/asyncio/session.py", line 505, in scalar
+    return await greenlet_spawn(
+                 └ <function greenlet_spawn at 0x7f2fc70ec860>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 201, in greenlet_spawn
+    result = context.throw(*sys.exc_info())
+             │       │      │   └ <built-in function exc_info>
+             │       │      └ <module 'sys' (built-in)>
+             │       └ <method 'throw' of 'greenlet.greenlet' objects>
+             └ <_AsyncIoGreenlet object at 0x7f2fc4122a40 (otid=0x7f2fc7206bb0) dead>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2399, in scalar
+    return self._execute_internal(
+           │    └ <function Session._execute_internal at 0x7f2fc651cae0>
+           └ <sqlalchemy.orm.session.Session object at 0x7f2fc4e633e0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/session.py", line 2249, in _execute_internal
+    result: Result[Any] = compile_state_cls.orm_execute_statement(
+                   │      │                 └ <classmethod(<function AbstractORMCompileState.orm_execute_statement at 0x7f2fc65b4180>)>
+                   │      └ <class 'sqlalchemy.orm.context.ORMSelectCompileState'>
+                   └ typing.Any
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/orm/context.py", line 306, in orm_execute_statement
+    result = conn.execute(
+             │    └ <function Connection.execute at 0x7f2fc6742ca0>
+             └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4e635c0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1419, in execute
+    return meth(
+           └ <bound method ClauseElement._execute_on_connection of <sqlalchemy.sql.selectable.Select object at 0x7f2fc4cbd340>>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/sql/elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           │          └ <function Connection._execute_clauseelement at 0x7f2fc6742fc0>
+           └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4e635c0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          │    └ <function Connection._execute_context at 0x7f2fc67431a0>
+          └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4e635c0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           │    └ <function Connection._exec_single_context at 0x7f2fc6743240>
+           └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4e635c0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    │    └ <function Connection._handle_dbapi_exception at 0x7f2fc67434c0>
+    └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4e635c0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+          │                    │              │                 └ ProgrammingError('<class \'asyncpg.exceptions.UndefinedTableError\'>: relation "user" does not exist')
+          │                    │              └ (<class 'sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_dbapi.ProgrammingError'>, ProgrammingError('<class \'async...
+          │                    └ <method 'with_traceback' of 'BaseException' objects>
+          └ ProgrammingError('(sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class \'asyncpg.exceptions.UndefinedTableError\'...
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    │    │       └ <function DefaultDialect.do_execute at 0x7f2fc6805800>
+    │    └ <sqlalchemy.dialects.postgresql.asyncpg.PGDialect_asyncpg object at 0x7f2fc6ab92b0>
+    └ <sqlalchemy.engine.base.Connection object at 0x7f2fc4e635c0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/engine/default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    │      │       │          └ ('oleg',)
+    │      │       └ 'SELECT "user".id, "user".username, "user".hashed_password \nFROM "user" \nWHERE "user".username = $1::VARCHAR'
+    │      └ <function AsyncAdapt_asyncpg_cursor.execute at 0x7f2fc61f2a20>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 585, in execute
+    self._adapt_connection.await_(
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+           │       │             └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d653f0>
+           │       └ <attribute 'parent' of 'greenlet.greenlet' objects>
+           └ <_AsyncIoGreenlet object at 0x7f2fc4122a40 (otid=0x7f2fc7206bb0) dead>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+    value = await result
+                  └ <coroutine object AsyncAdapt_asyncpg_cursor._prepare_and_execute at 0x7f2fc4d653f0>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 563, in _prepare_and_execute
+    self._handle_exception(error)
+    │    └ <function AsyncAdapt_asyncpg_cursor._handle_exception at 0x7f2fc61f2840>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 513, in _handle_exception
+    self._adapt_connection._handle_exception(error)
+    │    │                                   └ UndefinedTableError('relation "user" does not exist')
+    │    └ <member '_adapt_connection' of 'AsyncAdapt_asyncpg_cursor' objects>
+    └ <sqlalchemy.dialects.postgresql.asyncpg.AsyncAdapt_asyncpg_cursor object at 0x7f2fc42eda20>
+  File "/usr/local/lib/python3.12/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 797, in _handle_exception
+    raise translated_error from error
+          │                     └ UndefinedTableError('relation "user" does not exist')
+          └ ProgrammingError('<class \'asyncpg.exceptions.UndefinedTableError\'>: relation "user" does not exist')
+
+sqlalchemy.exc.ProgrammingError: (sqlalchemy.dialects.postgresql.asyncpg.ProgrammingError) <class 'asyncpg.exceptions.UndefinedTableError'>: relation "user" does not exist
+[SQL: SELECT "user".id, "user".username, "user".hashed_password 
+FROM "user" 
+WHERE "user".username = $1::VARCHAR]
+[parameters: ('oleg',)]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+[2026-03-02 17:49:46.909] INFO 25747bf2-e984-4892-94fc-5a9030cf2875 GET /docs -> 200 (0.3 ms)
+[2026-03-02 17:49:47.254] INFO e98519bd-a6f6-402a-9033-3bcd666394af GET /openapi.json -> 200 (0.4 ms)
+[2026-03-02 17:49:58.714] INFO - Create user: oleg
+[2026-03-02 17:49:58.715] INFO bef555fa-9878-4138-9e99-7d05866b1946 POST /auth/register/ -> 201 (304.0 ms)
+[2026-03-02 17:50:07.319] INFO 8d82a8d1-7457-4e12-b666-2884d03970d1 POST /auth/login -> 307 (0.6 ms)
+[2026-03-02 17:50:07.592] INFO - Authenticate user: oleg
+[2026-03-02 17:50:07.596] INFO e728d84f-0b68-4b34-b605-2287051ac774 POST /auth/login/ -> 200 (265.5 ms)
+[2026-03-02 17:51:33.811] INFO f3d2c456-5dc1-4afc-9dcd-da0130898cab GET /currency/list -> 200 (1538.1 ms)
+[2026-03-02 17:53:19.024] INFO 41a0bb2b-87ca-484d-9143-3cea43bd76e4 GET /docs -> 200 (0.4 ms)
+[2026-03-02 17:53:19.293] INFO 23a78357-47e6-4505-81f4-a7ef1595768f GET /openapi.json -> 200 (22.3 ms)
+[2026-03-02 17:53:32.420] INFO - Create user: string
+[2026-03-02 17:53:32.421] ERROR e798cb54-80d5-4f54-b1c7-6788d8cb9b34 POST /auth/register/ -> 500 (355.3 ms)
+Traceback (most recent call last):
+
+  File "/usr/local/bin/uvicorn", line 6, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function Command.main at 0x7fe3ca8f8720>
+           └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7fe3cb8a3bf0>
+         │    └ <function Command.invoke at 0x7fe3ca8f8400>
+         └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │   │      │    │           └ <click.core.Context object at 0x7fe3cb8a3bf0>
+           │   │      │    └ <function main at 0x7fe3ca8b7420>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7fe3ca907600>
+           └ <click.core.Context object at 0x7fe3cb8a3bf0>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │         └ ()
+           └ <function main at 0x7fe3ca8b7420>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 424, in main
+    run(
+    └ <function run at 0x7fe3ca993d80>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 594, in run
+    server.run()
+    │      └ <function Server.run at 0x7fe3ca993600>
+    └ <uvicorn.server.Server object at 0x7fe3ca9f17f0>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x7fe3ca8f7100>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x7fe3cba979b0>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x7fe3ca9f17f0>
+           │           │    │             └ None
+           │           │    └ <function Server.serve at 0x7fe3ca9936a0>
+           │           └ <uvicorn.server.Server object at 0x7fe3ca9f17f0>
+           └ <function run at 0x7fe3cac1f7e0>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7fe3ca873ca0>
+           │      └ <function Runner.run at 0x7fe3cb583560>
+           └ <asyncio.runners.Runner object at 0x7fe3cb6c9520>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /usr/local/lib/python3.12/site-packages/uvicorn/server.py:71> wai...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7fe3cb5811c0>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7fe3cb6c9520>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7fe3cb581120>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7fe3cb582f20>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7fe3cac35300>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/protocols/http/h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7fe3ca9cda00>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fe3c75c0f20>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fe3c75c0f20>>
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+                 │    └ <fastapi.applications.FastAPI object at 0x7fe3ca9cddf0>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7fe3ca9cda00>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/applications.py", line 1135, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fe3c75c0f20>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fe3c75c0f20>>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+  File "/usr/local/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fe3c75c0f20>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fe3c75c0f20>>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7fe3c75b71d0>
+          └ <fastapi.applications.FastAPI object at 0x7fe3ca9cddf0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x7fe3c7685c60>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7fe3c75c0f20>>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7fe3c75b7260>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7fe3c75b71d0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+                     │    │             │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7fe3c7685e40>
+                     │    │             └ <starlette.middleware.base._CachedRequest object at 0x7fe3c75c13d0>
+                     │    └ <function log_middleware at 0x7fe3c7684900>
+                     └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7fe3c75b7260>
+
+> File "/project/main.py", line 25, in log_middleware
+    response = await call_next(request)
+                     │         └ <starlette.middleware.base._CachedRequest object at 0x7fe3c75c13d0>
+                     └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7fe3c7685e40>
+
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+          │            │       │            │       └ <attribute '__context__' of 'BaseException' objects>
+          │            │       │            └ AttributeError("'NoneType' object has no attribute 'id'")
+          │            │       └ <attribute '__cause__' of 'BaseException' objects>
+          │            └ AttributeError("'NoneType' object has no attribute 'id'")
+          └ AttributeError("'NoneType' object has no attribute 'id'")
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+          │    │   │      │                      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7fe3c74f7ba0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7fe3c75b70e0>
+          └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7fe3c75b7260>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7fe3c74f7ba0>
+          │                            │    │    │     │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    │    └ <starlette.requests.Request object at 0x7fe3c7a78a40>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7fe3c75b7050>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7fe3c75b70e0>
+          └ <function wrap_app_handling_exceptions at 0x7fe3c9c2d940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fe3c74f7ce0>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7fe3c75b7050>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fe3c74f7ce0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <fastapi.routing.APIRouter object at 0x7fe3c7885dc0>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7fe3c75b7050>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fe3c74f7ce0>
+          │    │                │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x7fe3c7885dc0>>
+          └ <fastapi.routing.APIRouter object at 0x7fe3c7885dc0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fe3c74f7ce0>
+          │     │      │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │     └ <function Route.handle at 0x7fe3c9c2ede0>
+          └ APIRoute(path='/auth/register/', name='register_user', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fe3c74f7ce0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <function request_response.<locals>.app at 0x7fe3c7684c20>
+          └ APIRoute(path='/auth/register/', name='register_user', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fe3c74f7ce0>
+          │                            │    │        │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    └ <starlette.requests.Request object at 0x7fe3c75c0b90>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x7fe3c74f7d80>
+          └ <function wrap_app_handling_exceptions at 0x7fe3c9c2d940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7fe3c74f0180>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7fe3ca8b42c0>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <function request_response.<locals>.app.<locals>.app at 0x7fe3c74f7d80>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 101, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x7fe3c75c0b90>
+                     └ <function get_request_handler.<locals>.app at 0x7fe3c7684180>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x7fe3c9a5ccc0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 243, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'db': <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7fe3c75c47d0>, 'create_user': CreateUser(username='string', p...
+                 │         └ <function register_user at 0x7fe3c792e8e0>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+  File "/project/project/app/api/endpoints/auth.py", line 43, in register_user
+    access_token = await create_access_token(user.id, user.username)
+                         │                   │        └ None
+                         │                   └ None
+                         └ <function create_access_token at 0x7fe3c912fc40>
+
+AttributeError: 'NoneType' object has no attribute 'id'
+[2026-03-02 17:54:12.699] INFO a23f287b-1996-4d2f-a362-03de471b05ba GET /docs -> 200 (1.0 ms)
+[2026-03-02 17:54:12.921] INFO 732d1d9a-6fba-4b4c-b588-20ba1399fe8b GET /openapi.json -> 200 (18.5 ms)
+[2026-03-02 17:54:20.531] WARNING 1eeeffe2-475b-4721-a9c3-47ace3f97127 POST /auth/register/ -> 409 (55.3 ms)
+[2026-03-02 17:54:32.879] INFO - Create user: string2
+[2026-03-02 17:54:32.880] ERROR 9fb2e7f3-873c-4de8-80b8-137fca47358b POST /auth/register/ -> 500 (295.2 ms)
+Traceback (most recent call last):
+
+  File "/usr/local/bin/uvicorn", line 6, in <module>
+    sys.exit(main())
+    │   │    └ <Command main>
+    │   └ <built-in function exit>
+    └ <module 'sys' (built-in)>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1485, in __call__
+    return self.main(*args, **kwargs)
+           │    │     │       └ {}
+           │    │     └ ()
+           │    └ <function Command.main at 0x7f0ee4ca8720>
+           └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1406, in main
+    rv = self.invoke(ctx)
+         │    │      └ <click.core.Context object at 0x7f0ee5c4fc20>
+         │    └ <function Command.invoke at 0x7f0ee4ca8400>
+         └ <Command main>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 1269, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           │   │      │    │           │   └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │   │      │    │           └ <click.core.Context object at 0x7f0ee5c4fc20>
+           │   │      │    └ <function main at 0x7f0ee4c5f420>
+           │   │      └ <Command main>
+           │   └ <function Context.invoke at 0x7f0ee4cb7600>
+           └ <click.core.Context object at 0x7f0ee5c4fc20>
+  File "/usr/local/lib/python3.12/site-packages/click/core.py", line 824, in invoke
+    return callback(*args, **kwargs)
+           │         │       └ {'host': '0.0.0.0', 'app': 'main:app', 'port': 8000, 'uds': None, 'fd': None, 'reload': False, 'reload_dirs': (), 'reload_inc...
+           │         └ ()
+           └ <function main at 0x7f0ee4c5f420>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 424, in main
+    run(
+    └ <function run at 0x7f0ee4d77d80>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/main.py", line 594, in run
+    server.run()
+    │      └ <function Server.run at 0x7f0ee4d77600>
+    └ <uvicorn.server.Server object at 0x7f0ee4da3d40>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/server.py", line 67, in run
+    return asyncio_run(self.serve(sockets=sockets), loop_factory=self.config.get_loop_factory())
+           │           │    │             │                      │    │      └ <function Config.get_loop_factory at 0x7f0ee4ca7100>
+           │           │    │             │                      │    └ <uvicorn.config.Config object at 0x7f0ee5c4fc50>
+           │           │    │             │                      └ <uvicorn.server.Server object at 0x7f0ee4da3d40>
+           │           │    │             └ None
+           │           │    └ <function Server.serve at 0x7f0ee4d776a0>
+           │           └ <uvicorn.server.Server object at 0x7f0ee4da3d40>
+           └ <function run at 0x7f0ee59877e0>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           │      │   └ <coroutine object Server.serve at 0x7f0ee4c27ca0>
+           │      └ <function Runner.run at 0x7f0ee4f6b560>
+           └ <asyncio.runners.Runner object at 0x7f0ee5d10950>
+  File "/usr/local/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           │    │     │                  └ <Task pending name='Task-1' coro=<Server.serve() running at /usr/local/lib/python3.12/site-packages/uvicorn/server.py:71> wai...
+           │    │     └ <function BaseEventLoop.run_until_complete at 0x7f0ee4f691c0>
+           │    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+           └ <asyncio.runners.Runner object at 0x7f0ee5d10950>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 678, in run_until_complete
+    self.run_forever()
+    │    └ <function BaseEventLoop.run_forever at 0x7f0ee4f69120>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 645, in run_forever
+    self._run_once()
+    │    └ <function BaseEventLoop._run_once at 0x7f0ee4f6af20>
+    └ <_UnixSelectorEventLoop running=True closed=False debug=False>
+  File "/usr/local/lib/python3.12/asyncio/base_events.py", line 1999, in _run_once
+    handle._run()
+    │      └ <function Handle._run at 0x7f0ee599d300>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/asyncio/events.py", line 88, in _run
+    self._context.run(self._callback, *self._args)
+    │    │            │    │           │    └ <member '_args' of 'Handle' objects>
+    │    │            │    │           └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    │            │    └ <member '_callback' of 'Handle' objects>
+    │    │            └ <Handle Task.task_wakeup(<Future finished result=True>)>
+    │    └ <member '_context' of 'Handle' objects>
+    └ <Handle Task.task_wakeup(<Future finished result=True>)>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/protocols/http/h11_impl.py", line 410, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+                   └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7f0ee5bd8bf0>
+  File "/usr/local/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+                 │    │   │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f0ee197c3e0>>
+                 │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f0ee197c3e0>>
+                 │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+                 │    └ <fastapi.applications.FastAPI object at 0x7f0ee3e20800>
+                 └ <uvicorn.middleware.proxy_headers.ProxyHeadersMiddleware object at 0x7f0ee5bd8bf0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/applications.py", line 1135, in __call__
+    await super().__call__(scope, receive, send)
+                           │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f0ee197c3e0>>
+                           │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f0ee197c3e0>>
+                           └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+  File "/usr/local/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <bound method RequestResponseCycle.send of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f0ee197c3e0>>
+          │    │                │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f0ee197c3e0>>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7f0ee196ec90>
+          └ <fastapi.applications.FastAPI object at 0x7f0ee3e20800>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+          │    │   │      │        └ <function ServerErrorMiddleware.__call__.<locals>._send at 0x7f0ee18abc40>
+          │    │   │      └ <bound method RequestResponseCycle.receive of <uvicorn.protocols.http.h11_impl.RequestResponseCycle object at 0x7f0ee197c3e0>>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f0ee196ecc0>
+          └ <starlette.middleware.errors.ServerErrorMiddleware object at 0x7f0ee196ec90>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+                     │    │             │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7f0ee18abd80>
+                     │    │             └ <starlette.middleware.base._CachedRequest object at 0x7f0ee197bf50>
+                     │    └ <function log_middleware at 0x7f0ee1a34900>
+                     └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f0ee196ecc0>
+
+> File "/project/main.py", line 25, in log_middleware
+    response = await call_next(request)
+                     │         └ <starlette.middleware.base._CachedRequest object at 0x7f0ee197bf50>
+                     └ <function BaseHTTPMiddleware.__call__.<locals>.call_next at 0x7f0ee18abd80>
+
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+          │            │       │            │       └ <attribute '__context__' of 'BaseException' objects>
+          │            │       │            └ TypeError("create_access_token() missing 1 required positional argument: 'expires_delta'")
+          │            │       └ <attribute '__cause__' of 'BaseException' objects>
+          │            └ TypeError("create_access_token() missing 1 required positional argument: 'expires_delta'")
+          └ TypeError("create_access_token() missing 1 required positional argument: 'expires_delta'")
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+          │    │   │      │                      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7f0ee18ab9c0>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7f0ee1969ca0>
+          └ <starlette.middleware.base.BaseHTTPMiddleware object at 0x7f0ee196ecc0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+          │                            │    │    │     │      │        └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.send_no_error at 0x7f0ee18ab9c0>
+          │                            │    │    │     │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │                            │    │    │     └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    │    └ <starlette.requests.Request object at 0x7f0ee1978f20>
+          │                            │    └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f0ee196ee40>
+          │                            └ <starlette.middleware.exceptions.ExceptionMiddleware object at 0x7f0ee1969ca0>
+          └ <function wrap_app_handling_exceptions at 0x7f0ee3fed940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f0ee18abe20>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f0ee196ee40>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f0ee18abe20>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <fastapi.routing.APIRouter object at 0x7f0ee1a7c3b0>
+          └ <fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware object at 0x7f0ee196ee40>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+          │    │                │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f0ee18abe20>
+          │    │                │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │    │                └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <bound method Router.app of <fastapi.routing.APIRouter object at 0x7f0ee1a7c3b0>>
+          └ <fastapi.routing.APIRouter object at 0x7f0ee1a7c3b0>
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+          │     │      │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f0ee18abe20>
+          │     │      │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │     │      └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │     └ <function Route.handle at 0x7f0ee3feede0>
+          └ APIRoute(path='/auth/register/', name='register_user', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+          │    │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f0ee18abe20>
+          │    │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │    │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │    └ <function request_response.<locals>.app at 0x7f0ee1a34c20>
+          └ APIRoute(path='/auth/register/', name='register_user', methods=['POST'])
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+          │                            │    │        │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f0ee18abe20>
+          │                            │    │        │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │                            │    │        └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          │                            │    └ <starlette.requests.Request object at 0x7f0ee197c470>
+          │                            └ <function request_response.<locals>.app.<locals>.app at 0x7f0ee18a1940>
+          └ <function wrap_app_handling_exceptions at 0x7f0ee3fed940>
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/usr/local/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+          │   │      │        └ <function wrap_app_handling_exceptions.<locals>.wrapped_app.<locals>.sender at 0x7f0ee18a0540>
+          │   │      └ <function BaseHTTPMiddleware.__call__.<locals>.call_next.<locals>.receive_or_disconnect at 0x7f0ee18aba60>
+          │   └ {'type': 'http', 'asgi': {'version': '3.0', 'spec_version': '2.3'}, 'http_version': '1.1', 'server': ('172.22.0.3', 8000), 'c...
+          └ <function request_response.<locals>.app.<locals>.app at 0x7f0ee18a1940>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 101, in app
+    response = await f(request)
+                     │ └ <starlette.requests.Request object at 0x7f0ee197c470>
+                     └ <function get_request_handler.<locals>.app at 0x7f0ee1a34180>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                         └ <function run_endpoint_function at 0x7f0ee3e14cc0>
+  File "/usr/local/lib/python3.12/site-packages/fastapi/routing.py", line 243, in run_endpoint_function
+    return await dependant.call(**values)
+                 │         │      └ {'db': <sqlalchemy.ext.asyncio.session.AsyncSession object at 0x7f0ee197e990>, 'create_user': CreateUser(username='string2', ...
+                 │         └ <function register_user at 0x7f0ee1ce68e0>
+                 └ Dependant(path_params=[], query_params=[], header_params=[], cookie_params=[], body_params=[ModelField(field_info=Body(Pydant...
+
+  File "/project/project/app/api/endpoints/auth.py", line 43, in register_user
+    access_token = await create_access_token(new_user.id, new_user.username)
+                         │                   │        │   │        └ <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7f0ee2dbde40>
+                         │                   │        │   └ <project.app.api.models.user.User object at 0x7f0ee1969c40>
+                         │                   │        └ <sqlalchemy.orm.attributes.InstrumentedAttribute object at 0x7f0ee2dbdda0>
+                         │                   └ <project.app.api.models.user.User object at 0x7f0ee1969c40>
+                         └ <function create_access_token at 0x7f0ee34e7c40>
+
+TypeError: create_access_token() missing 1 required positional argument: 'expires_delta'
+[2026-03-02 17:55:40.670] INFO f68160a5-4bb2-4f33-9cba-37c3e507b8dc GET /docs -> 200 (0.5 ms)
+[2026-03-02 17:55:40.890] INFO a2898a78-4288-4ffb-938b-831f73648725 GET /openapi.json -> 200 (19.5 ms)
+[2026-03-02 17:55:50.263] INFO - Create user: string3
+[2026-03-02 17:55:50.268] INFO f2b1d7ca-ed0d-40a5-ba80-ceeabfa9a6ab POST /auth/register/ -> 201 (353.0 ms)
+[2026-03-02 17:58:05.448] WARNING 6c830e15-d8d1-4c77-878a-8f30004bc568 GET /currency/list -> 401 (1.3 ms)
+[2026-03-02 17:58:19.568] WARNING 8c527457-fb82-4163-9287-cbe1aca34833 GET /currency/login -> 401 (0.9 ms)
+[2026-03-02 17:59:34.601] INFO c8acf051-df44-4ddc-8dcc-ba2ea43b295e GET /auth/register -> 307 (0.4 ms)
+[2026-03-02 17:59:34.612] WARNING 7e71a3a1-b392-4851-b485-ab24f7d54e33 GET /auth/register/ -> 405 (0.4 ms)
+[2026-03-02 17:59:40.341] WARNING 179e6ad2-963a-4b2c-bdd8-ac055a50a60c GET /auth/register/ -> 405 (0.4 ms)
+[2026-03-02 18:00:40.442] WARNING 023eb8c3-b133-4842-8304-cb85ee50ab85 GET /currency/list -> 401 (0.4 ms)
+[2026-03-02 18:00:50.094] INFO 8876cc8e-4aaf-45a8-a084-7f8cc266a0fa GET /auth/login -> 307 (0.3 ms)
+[2026-03-02 18:00:50.101] WARNING f60753f6-d1cd-4715-bd4c-2623d5c38e68 GET /auth/login/ -> 405 (0.3 ms)
+[2026-03-02 18:01:17.164] WARNING 99294e08-1477-4472-a25c-2315c8e7b22a GET /auth/docs -> 404 (0.3 ms)
+[2026-03-02 18:01:20.228] INFO fa1c8753-7831-49f4-aa17-053e94ee68c2 GET /docs -> 200 (0.4 ms)
+[2026-03-02 18:01:20.456] INFO 58c30eb9-5490-4c20-a42b-314f4c005ec5 GET /openapi.json -> 200 (0.3 ms)
+[2026-03-02 18:01:20.629] INFO 26f01d64-80b5-41b1-941c-b8166b9daa4c GET /docs -> 200 (0.3 ms)
+[2026-03-02 18:01:20.777] INFO 6e353938-f6ed-43ce-aea5-7f109eb0ee7f GET /openapi.json -> 200 (0.4 ms)
+[2026-03-02 18:01:30.857] INFO 208b7a53-2081-4fcb-9516-7417b13ba095 POST /auth/login -> 307 (0.8 ms)
+[2026-03-02 18:01:31.129] INFO - Authenticate user: oleg
+[2026-03-02 18:01:31.130] INFO e7f46f3a-480d-477f-bbb8-613f06029624 POST /auth/login/ -> 200 (261.0 ms)
+[2026-03-02 18:01:44.714] INFO ac86c155-8997-438f-a602-20c8cddbfa52 GET /currency/USD -> 200 (1102.0 ms)
+[2026-03-02 18:02:32.350] WARNING e50d1486-d197-48ef-8318-1090cc50344f GET /auth/login/ -> 405 (0.3 ms)
+[2026-03-02 18:02:55.789] WARNING 39b8b2bc-1a4e-4eb8-b870-df85d43df2af GET /auth/login/ -> 405 (0.4 ms)
