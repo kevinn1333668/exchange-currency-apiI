@@ -130,47 +130,54 @@ Tests use a separate test database.
 
 ## 📁 Project Structure
 
-project/
-│
-├── app/
-│   ├── api/
-│   │   ├── __init__.py
-│   │   ├── endpoints/
-│   │   │   ├── __init__.py
-│   │   │   ├── auth.py
-│   │   │   ├── currency.py
-│   │   │   └── ...
-│   │   ├── models/
-│   │   │    ├── __init__.py
-│   │   │    └── user.py
-│   │   └── schemas/
-│   │       └── schemas.py
-│   ├── backend
-│   │    ├── db.py
-│   │    └── db_depends.py
-│   ├── core/
-│   │   ├── __init__.py
-│   │   ├── config.py
-│   │   ├── logging_config.py
-│   │   └── security.py
-│   ├── utils/
-│   │   ├── __init__.py
-│   │   └── external_api.py
-│   ├── tests/
-│   │   ├── __init__.py 
-│   │   ├── conftest.py
-│   │   ├── test_endpoints.py
-│   │   └── test_registry.py
-│   └── __init__.py
-├── .env
-├── .gitignore
+.
 ├── alembic.ini
 ├── docker-compose.yml
 ├── Dockerfile
+├── logs
+│   └── app.log
 ├── main.py
+├── project
+│   ├── app
+│   │   ├── api
+│   │   │   ├── endpoints
+│   │   │   │   ├── auth.py
+│   │   │   │   ├── currency.py
+│   │   │   │   └── __init__.py
+│   │   │   ├── __init__.py
+│   │   │   ├── models
+│   │   │   │   ├── __init__.py
+│   │   │   │   └── user.py
+│   │   │   └── schemas
+│   │   │       └── schemas.py
+│   │   ├── backend
+│   │   │   ├── db_depends.py
+│   │   │   └── db.py
+│   │   ├── core
+│   │   │   ├── config.py
+│   │   │   ├── __init__.py
+│   │   │   ├── logging_config.py
+│   │   │   └── security.py
+│   │   ├── __init__.py
+│   │   ├── migrations
+│   │   │   ├── env.py
+│   │   │   ├── README
+│   │   │   ├── script.py.mako
+│   │   │   └── versions
+│   │   │       └── 77f05efe7aab_init.py
+│   │   ├── tests
+│   │   │   ├── conftest.py
+│   │   │   ├── __init__.py
+│   │   │   ├── test_endpoints.py
+│   │   │   └── test_registry.py
+│   │   └── utils
+│   │       ├── external_api.py
+│   │       └── __init__.py
+│   └── __init__.py
 ├── pyproject.toml
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── structure.txt
 
 
 ---
