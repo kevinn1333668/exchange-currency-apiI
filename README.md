@@ -129,7 +129,7 @@ Tests use a separate test database.
 ---
 
 ## 📁 Project Structure
-
+```
 .
 ├── alembic.ini
 ├── docker-compose.yml
@@ -178,7 +178,7 @@ Tests use a separate test database.
 ├── README.md
 ├── requirements.txt
 └── structure.txt
-
+```
 
 ---
 
